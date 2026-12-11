@@ -1,0 +1,25 @@
+# Android / Gradle / IDE
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Python mock-server cache
+__pycache__/
+*.py[cod]
+
+# RGR documentation, methodology & generated artifacts
+RGR RPZMP.pdf
+RGR_TRACKER.md
+ARCHITECTURE.md
+reports/
+screenshots/
+images/
